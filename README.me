@@ -1,0 +1,35 @@
+# Iris Classification with scikit-learn
+
+Comparison of three models on the Iris dataset (150 flowers, 3 classes, 4 features).
+
+## Models
+
+- Logistic Regression (`max_iter=200`)
+- k-NN (`n_neighbors=3`)
+- Decision Tree (`max_depth=3`)
+
+## Installation
+
+```bash
+pip install scikit-learn matplotlib
+```
+
+## Usage
+
+```bash
+python main.py
+```
+
+The script shows a scatter plot, trains the models, prints their accuracy and saves the confusion matrices to the `output/` folder.
+
+## Results
+
+Split: 80 % training, 20 % test (`stratify=y`, `random_state=42`).
+
+| Model               | Accuracy |
+|---------------------|----------|
+| k-NN                | 1.00     |
+| Logistic Regression | 0.97     |
+| Decision Tree       | 0.97     |
+
+The test set contains only 30 flowers, so the difference between the models is a single prediction.
